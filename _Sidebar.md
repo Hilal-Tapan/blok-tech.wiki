@@ -1,25 +1,25 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Ideas & Concept](https://github.com/Hilal-Tapan/blok-tech/wiki/concept)
+* [Job Stories](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
+* [Requirements](https://github.com/Hilal-Tapan/blok-tech/wiki/requirements)
+* [Interface](https://github.com/Hilal-Tapan/blok-tech/wiki/interface)
+* [Design & Styling](https://github.com/Hilal-Tapan/blok-tech/wiki/design-&-styling)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/Hilal-Tapan/blok-tech/wiki/Version-Control)
+* [Text Editor](https://github.com/Hilal-Tapan/blok-tech/wiki/Text-editor)
+* [Command Line](https://github.com/Hilal-Tapan/blok-tech/wiki/Command-line)
+* [Coding standards](https://github.com/Hilal-Tapan/blok-tech/wiki/standards)
+* [Linters](https://github.com/Hilal-Tapan/blok-tech/wiki/linters)
+* [Deployment](https://github.com/Hilal-Tapan/blok-tech/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/Hilal-Tapan/blok-tech/wiki/templating)
+* [Database structure](https://github.com/Hilal-Tapan/blok-tech/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/Hilal-Tapan/blok-tech/wiki/javascript)
+* [Component](https://github.com/Hilal-Tapan/blok-tech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/Hilal-Tapan/blok-tech/wiki/feedback)
+* [Progress](https://github.com/Hilal-Tapan/blok-tech/wiki/progress)
+* [Resources](https://github.com/Hilal-Tapan/blok-tech/wiki/resources)
