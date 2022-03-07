@@ -18,3 +18,5 @@ De gebruiker moet reviews kunnen lezen
 De gebruiker moet een persoonlijk profiel kunnen aanmaken
 De gebruiker moet makkelijk kunnen inloggen
 De gebruiker moet de app kunnen downloaden
+
+## Design & Styling
