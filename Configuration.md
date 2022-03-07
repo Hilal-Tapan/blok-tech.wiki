@@ -4,4 +4,8 @@
 
 ## command line
 
-# Coding standarts
+## Coding standarts
+
+## Linters
+
+## Deployment
