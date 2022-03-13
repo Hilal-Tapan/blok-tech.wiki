@@ -13,3 +13,4 @@ Een voordeel van een online linter is dat het lekker snel is, je hoeft niks te d
 
 
 https://cogut.medium.com/what-is-linting-how-does-a-linter-work-49381f28fc60
+https://www.jslint.com/ 
