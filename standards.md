@@ -8,7 +8,7 @@
 * Gebruik een hoofdletter voor speciale SQL-woorden en functienamen om ze te onderscheiden van tabel- en kolomnamen.
 * Vermijd lange rijen. Het is voor mensen gemakkelijker om regelblokken te lezen die horizontaal kort en verticaal lang zijn.
 
-Voordelen van coding standarts:
+## Voordelen van coding standarts:
 * Biedt uniformiteit aan de code die door verschillende ingenieurs is gemaakt.
 * Maakt het maken van herbruikbare code mogelijk.
 * Maakt het gemakkelijker om fouten op te sporen.
