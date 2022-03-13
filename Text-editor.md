@@ -7,3 +7,5 @@ Het kleurenthema wat ik heb ingesteld is dark+ (default dark). Ik ben vaak tot l
 
 ## Extensies
 De extensie die ik het meeste gebruik is Beautify. Ik ben erg chaotisch en dit zie je vaak ook terug in mijn code, daarom maak ik veel gebruik van Beautify. Dit helpt me de juiste witregels en tabs te gebruiken binnen de code.
+
+Een andere die ik veel gebruik is de Live Share extensie van Microsoft. Dit gebruik ik eigenlijk altijd wanneer ik me geschreven pagina's wil bekijken.
