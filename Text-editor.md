@@ -1,1 +1,2 @@
-Text editor
+# Text editor
+De text editor die ik gebruik is Visual Studio Code. Deze editor gebruik ik eigenlijk al sinds ik begonnen ben met coderen. Ik vind het een hele fijne editor. Vrijwel in alle tutorials die de school aanbied word Visual Studio Code gebruikt en dat is handig bij het leren. Daarom gebruik ik deze editor.
