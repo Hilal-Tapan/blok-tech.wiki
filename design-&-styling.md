@@ -2,7 +2,7 @@ design & styling
 
 ## Wireframes
 ![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/design3.png)
-![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/design2.png)
+![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/design%202%20goede.png)
 ![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/design1.png)
 
 ## Algemene stijlen
