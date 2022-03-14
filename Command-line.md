@@ -2,7 +2,7 @@
 Tijdens de les heb ik een cheatsheet gemaakt van de command lines die belangrijk zijn voor ons tijdens dit blok.
 
 ## TERMINAL CHEATSHEET
-* Npm innit (maakt een Jason package)
+* ```Npm innit``` (maakt een Jason package)
 * Npm install (niks achter typen -> degene die in package.json staan worden geïnstalleerd, als je wat anders wilt zet het erachter)
 * Npm start (command starten van iets)
 * Cd (naar andere folder gaan)
