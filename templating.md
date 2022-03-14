@@ -8,7 +8,7 @@ Tijdens mijn onderzoek naar welke templating engine in wou gebruiken neigde ik h
 "EJS: EJS of Embedded Javascript Templating is een template-engine die wordt gebruikt door Node.js. De templating engine helpt bij het maken van een HTML-sjabloon met minimale code. Het kan ook gegevens in de HTML-sjabloon aan de clientside injecteren en de uiteindelijke HTML produceren. EJS is een eenvoudige templating engine die wordt gebruikt om HTML-opmaak te genereren met gewoon JavaScript. Het helpt ook om JavaScript in HTML-pagina's in te sluiten" (GeeksforGeeks, 2021). 
 
 voor de installatie heb ik deze code gebruikt in de terminal:
-npm install ejs --save
+* ```npm install ejs --save```
 
 
 bron: https://www.geeksforgeeks.org/use-ejs-as-template-engine-in-node-js/ 
