@@ -1,4 +1,6 @@
 ## Jobstories
+Ik heb gebruik gemaakt van jobstories binnen mijn concept. Ik heb ze op deze manier opgesteld: **Job Story = Wanneer ik ..., wil ik ..., zodat ik...**
+
 De jobstories die ik heb opgesteld zijn:
 * Wanneer ik de app gebruik wil ik gematcht worden met hotspots 
 * Wanneer ik de hotspot matcher heb gebruikt wil de gelijk een afspraak kunnen maken voor de hotspot
