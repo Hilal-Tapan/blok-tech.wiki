@@ -3,7 +3,7 @@ Programmeerfouten zijn slecht, het kan storingen veroorzaken die frustrerend kun
 
 Ik heb zelf geen gebruik gemaakt van een linter, maar achteraf gezien had ik dit misschien wel moeten doen. Bij het horen dat het niet verplicht was heb ik op het moment zelf er niet heel veel aandacht aan geschonken maar tijdens het verdiepen naar de linters kwam ik erachter dat het eigenlijk heel handig is.
 
-Nadat ik hier achter kwam heb ik regelmatig een online linter gebruikt, namelijk Jslint. Jslint checkt de JavaScript na op een simpele manier. Je plakt de code die je wil laten nachecken en rechts zie je het commentaar erop.
+Nadat ik hier achter kwam heb ik regelmatig een online linter gebruikt, namelijk Jslint en Jshint. Dit zijn beide linters die de JavaScript nachecken op een simpele manier. Je plakt de code die je wil laten nachecken en rechts zie je het commentaar erop.
 
 Een voordeel van een online linter is dat het lekker snel is, je hoeft niks te downloaden. Een nadeel hiervan is dat het niet naar meerdere mappen tegelijk kan kijken en dus zegt dat bijvoorbeeld sommige variabelen undefined zijn.
 
@@ -14,3 +14,4 @@ Een voordeel van een online linter is dat het lekker snel is, je hoeft niks te d
 
 * https://cogut.medium.com/what-is-linting-how-does-a-linter-work-49381f28fc60
 * https://www.jslint.com/ 
+* https://jshint.com/
