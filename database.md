@@ -8,3 +8,5 @@ Verder had ik wel moeite met de database koppelen aan mijn server, maar de video
 
 De images zijn de hotspot foto's. De reviews zijn de reviews die de gebruiker zelf invult in de app, deze worden in dit mapje opgeslagen.
 
+![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/database.png)
+
