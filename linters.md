@@ -7,10 +7,11 @@ Nadat ik hier achter kwam heb ik regelmatig een online linter gebruikt, namelijk
 
 Een voordeel van een online linter is dat het lekker snel is, je hoeft niks te downloaden. Een nadeel hiervan is dat het niet naar meerdere mappen tegelijk kan kijken en dus zegt dat bijvoorbeeld sommige variabelen undefined zijn.
 
-* insert foto
+![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/linter.png)
 
 
 
 
 * https://cogut.medium.com/what-is-linting-how-does-a-linter-work-49381f28fc60
 * https://www.jslint.com/ 
+* img: https://img.devrant.com/devrant/rant/r_1485824_tQLAL.jpg
