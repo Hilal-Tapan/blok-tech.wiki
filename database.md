@@ -5,5 +5,6 @@ Het installeren van MongoDb vond ik in het begin was lastig, maar dit kwam omdat
 Verder had ik wel moeite met de database koppelen aan mijn server, maar de videos van Sonja waren erg fijn. Uiteindelijk is het goedgekomen maar ik was wel een hele dag bezig met de database installeren, koppelen etc. Nu die het doet vind ik hem erg fijn en heb twee mapjes binnen de database namelijk:
 * Images
 * Reviews
+
 De images zijn de hotspot foto's. De reviews zijn de reviews die de gebruiker zelf invult in de app, deze worden in dit mapje opgeslagen.
 
