@@ -1,7 +1,7 @@
 design & styling
 
 ## ALGEMENE STIJLEN
-:root {
+```:root {
     --mainColor: black;
     --background-color: whitesmoke;
     --colorOrange: rgb(245, 147, 102);
@@ -15,4 +15,4 @@ design & styling
 body {
     background-color: var(--background-color);
     font-family: helvetica;
-}
+}```
