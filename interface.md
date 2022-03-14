@@ -3,3 +3,4 @@ Nadat het concept compleet was ben ik direct begonnen met de interface uitwerken
 
 Ik vond het in ieder geval belangrijk om een navigatie menu te hebben binnen te app, zodat de gebruiker kan navigeren tussen de verschillende pagina's.
 
+![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/interface.png)
