@@ -1,5 +1,8 @@
 design & styling
 
+## 
+*INSERT FOTO
+
 ## ALGEMENE STIJLEN
 ```:root {
     --mainColor: black;
