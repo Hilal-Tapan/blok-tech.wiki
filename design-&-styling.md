@@ -23,7 +23,8 @@ body {
 }```
 
 ## Inspiratie
-* insert foto
+De inspiratie voor de huisstijl was voortgekomen uit deze app. Ik vond de kleuren heel vrolijk en fijn ogen.
+![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/inspo.png)
 
 
 bronnen: https://www.sketchappsources.com/free-source/4215-tinder-app-concept-sketch-freebie-resource.html
