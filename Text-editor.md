@@ -8,6 +8,7 @@ Het kleurenthema wat ik heb ingesteld is dark+ (default dark). Ik ben vaak tot l
 
 
 ## Extensies
-De extensie die ik het meeste gebruik is Beautify. Ik ben erg chaotisch en dit zie je vaak ook terug in mijn code, daarom maak ik veel gebruik van Beautify. Dit helpt me de juiste witregels en tabs te gebruiken binnen de code.
+Je kunt in VS Code verschillende extensies downloaden. Dit doe je door op de weergave extensies te klikken in de activiteitenbalk aan de zijkant van VS Code. Je kan dit ook openen door de sneltoets Command+Shift+X te gebruiken. Wanneer je deze opent zie je populaire extensies maar je kan ook zelf zoeken met behulp van de zoekbalk.
 
+De extensie die ik het meeste gebruik is Beautify. Ik ben erg chaotisch en dit zie je vaak ook terug in mijn code, daarom maak ik veel gebruik van Beautify. Dit helpt me de juiste witregels en tabs te gebruiken binnen de code.
 Een andere die ik veel gebruik is de Live Share extensie van Microsoft. Dit gebruik ik eigenlijk altijd wanneer ik me geschreven pagina's wil bekijken.
