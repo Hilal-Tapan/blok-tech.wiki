@@ -6,4 +6,3 @@
 
 
 
-bron: https://nl.wikipedia.org/wiki/Versiebeheersysteem 
