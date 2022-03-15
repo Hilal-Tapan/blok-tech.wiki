@@ -1,6 +1,7 @@
 # Inleiding 
 Voor blok-Tech is het de bedoeling dat we een matching applicatie maken. Het blok bestaat uit drie vakken namelijk project-tech, back-end en front-end, voor elk vak leveren we een deel op. Ik zal wat vertellen over mijn concept en hoe ik hierop ben gekomen.
 
+![](https://github.com/Hilal-Tapan/blok-tech/blob/main/static/images/HEADER.png)
 ## Concept
 De Hotspot app is een app die mensen koppelt aan leuke uitjes. De gebruiker vult zijn of haar interesses in en krijgt zo hotspots voorgesteld. De gebruiker kan vervolgens op de rode knop klikken bij geen interesse en op de groene knop bij wel interesse. Bij wel interesse krijgt de gebruiker de mogelijkheid op gelijk een afspraak in te plannen, recensies te lezen en achterlaten en om het uitje aan de favorieten toe te voegen. 
 
