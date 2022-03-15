@@ -8,3 +8,5 @@
 * Crockford, D. (z.d.). JSLint: The JavaScript Code Quality and Coverage Tool. JSLint. Geraadpleegd op 15 maart 2022, van https://www.jslint.com/
 
 * Kovalyov, A. (z.d.). JSHint, a JavaScript Code Quality Tool. Jshint. Geraadpleegd op 15 maart 2022, van https://jshint.com/
+
+* Cloud Application Platform | Heroku. (z.d.). Heroku. Geraadpleegd op 15 maart 2022, van https://www.heroku.com/
