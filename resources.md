@@ -12,3 +12,7 @@
 * Cloud Application Platform | Heroku. (z.d.). Heroku. Geraadpleegd op 15 maart 2022, van https://www.heroku.com/
 
 * GeeksforGeeks. (2021, 10 juli). Use EJS as Template Engine in Node.js. Geraadpleegd op 15 maart 2022, van https://www.geeksforgeeks.org/use-ejs-as-template-engine-in-node-js/
+
+* Intersection Observer API - Web APIs | MDN. (2022, 9 februari). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+
+* HTML Drag and Drop API - Web APIs | MDN. (2022, 14 maart). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API
