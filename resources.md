@@ -1,3 +1,3 @@
 # Resources
 * Wikipedia-bijdragers. (2022, 10 maart). Versiebeheersysteem. Wikipedia. Geraadpleegd op 15 maart 2022, van https://nl.wikipedia.org/wiki/Versiebeheersysteem
-*
+* Coding Standards and Best Practices To Follow. (2021, 2 februari). BrowserStack. Geraadpleegd op 15 maart 2022, van https://www.browserstack.com/guide/coding-standards-best-practices#:%7E:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code
