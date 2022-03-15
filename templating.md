@@ -11,4 +11,4 @@ voor de installatie heb ik deze code gebruikt in de terminal:
 * ```npm install ejs --save```
 
 
-bron: https://www.geeksforgeeks.org/use-ejs-as-template-engine-in-node-js/ 
+* GeeksforGeeks. (2021, 10 juli). Use EJS as Template Engine in Node.js. Geraadpleegd op 15 maart 2022, van https://www.geeksforgeeks.org/use-ejs-as-template-engine-in-node-js/
