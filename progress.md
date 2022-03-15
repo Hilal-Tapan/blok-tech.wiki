@@ -9,7 +9,7 @@ Bij backend zijn we ook veel aan de slag geweest met de terminal. We hebben bijv
 De video's vond ik erg duidelijk en goed uitgelegd.
 
 **Frontend**
-Voor frontend heb ik in week 1 een javascript cursus gevolgd van Freecodecamp. Omdat ik zelf nog niet eerder echt javascript had gehad, dus ik deed een snelle spoedcursus over de basis dingen van javascript. Dit hielp me erg met de lessen beter te begrijpen. Verder heb ik voor frontend 
+Voor frontend heb ik in week 1 een javascript cursus gevolgd van Freecodecamp. Omdat ik zelf nog niet eerder echt javascript had gehad, dus ik deed een snelle spoedcursus over de basis dingen van javascript. Dit hielp me erg met de lessen beter te begrijpen. Verder heb ik voor frontend nagedacht over me progressive enhancement.
 
 
 ## Week 2
@@ -22,7 +22,7 @@ Voor backend deze week heb ik me ingelezen over routing en heb routing files aan
 
 **Frontend**
 Deze week heb ik me verdiept in API's. Ik vond het verschil tussen third party en web API erg lastig, toen ben ik gaan zitten met Danny en heeft me het duidelijk uitgelegd. Na deze uitleg begreep ik het verschil zo goed dat ik het de mede studenten regelmatig uitlegde. 😏
-Nadat ik het verschil snapte maakte ik een keuze in wat in wou uitwerken en welke API's daarbij passen.
+Nadat ik het verschil snapte maakte ik een keuze in wat in wou uitwerken en welke API's daarbij passen. Ik dacht aan drag & drop, intersection observer and web API. En ik dacht aan google recensies inladen als third party API. Daarnaast was er wat leeswerk deze week.
 
 ## Week 3
 **Project-tech**
@@ -33,7 +33,8 @@ Ook heb ik me ingelezen over linters, niet gedownload. Wel gebruik ik regelmatig
 In week 3 ben ik aan de slag gegaan met MongoDB. Dit ging in het begin fout want ik keek de verkeerde video tutorial. Danny wees me hierop en daarna heb ik de juiste tutorial gevolgd. Ik vond de videos van Sonja weer super fijn deze week want ze hielpen enorm. Het koste wel wat tijd om dit werkend te krijgen maar zeker wel te doen. 
 
 **Frontend**
-
+Deze week heb ik in een codepen progressive enhancements uitgeprobeerd. Dit ging supergoed en stelde me gerust dat het best te doen is. 🥳
+Verder was er behoorlijk wat leeswerk, ik ging hier moeilijk doorheen. Ik ben meer een video kijker dan een lezer.
 
 ## Week 4
 **Project-tech**
@@ -44,3 +45,5 @@ Deze week ben ik aan de slag gegaan met de server naar de database te sturen. Di
 Ik heb verder gewerkt aan me templating engine en veel gepusht naar github.
 
 **Frontend**
+Deze week heb ik eigenlijk niet heel veel gedaan voor frontend omdat de deadlines van backend en project eerst kwamen. Hier was ik veel tijd aan kwijt dus sorry frontend en Danny. 🤓  😬
+
