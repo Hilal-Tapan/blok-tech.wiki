@@ -3,4 +3,4 @@ Voor project tech is het de bedoeling dat de website live op het web moet staat 
 Heroku heeft een handleiding op de site met hoe je het download, dit was erg duidelijk en fijn. Daarnaast is het mogelijk om je Github te koppelen aan Heroku waardoor je veranderingen kan pushen en updaten. 
 Het enige wat een beetje ingewikkeld was was het live zetten van je site, na wat geknoei met medestudenten is dit gelukt!
 
-bronnen: Heroku.com 
+* Cloud Application Platform | Heroku. (z.d.). Heroku. Geraadpleegd op 15 maart 2022, van https://www.heroku.com/
