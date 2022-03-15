@@ -45,5 +45,5 @@ Deze week ben ik aan de slag gegaan met de server naar de database te sturen. Di
 Ik heb verder gewerkt aan me templating engine en veel gepusht naar github.
 
 **Frontend**
-Deze week heb ik eigenlijk niet heel veel gedaan voor frontend omdat de deadlines van backend en project eerst kwamen. Hier was ik veel tijd aan kwijt dus sorry frontend en Danny. 🤓  😬
+Deze week heb ik eigenlijk niet heel veel gedaan voor frontend omdat de deadlines van backend en project eerst kwamen. Hier was ik veel tijd aan kwijt dus sorry Danny. 🤓  😬
 
