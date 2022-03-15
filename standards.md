@@ -18,4 +18,4 @@ Coding standarts geeft een uniform uiterlijk aan de codes die door verschillende
 * Maak code eenvoudiger, leesbaarder en gemakkelijker te onderhouden.
 * Verhoogt de efficiëntie van de programmeur en genereert snellere resultaten.
 
-Bron: https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code. 
+Bron: Coding Standards and Best Practices To Follow. (2021, 2 februari). BrowserStack. Geraadpleegd op 15 maart 2022, van https://www.browserstack.com/guide/coding-standards-best-practices#:%7E:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code 
