@@ -10,3 +10,5 @@
 * Kovalyov, A. (z.d.). JSHint, a JavaScript Code Quality Tool. Jshint. Geraadpleegd op 15 maart 2022, van https://jshint.com/
 
 * Cloud Application Platform | Heroku. (z.d.). Heroku. Geraadpleegd op 15 maart 2022, van https://www.heroku.com/
+
+* GeeksforGeeks. (2021, 10 juli). Use EJS as Template Engine in Node.js. Geraadpleegd op 15 maart 2022, van https://www.geeksforgeeks.org/use-ejs-as-template-engine-in-node-js/
