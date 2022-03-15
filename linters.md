@@ -12,6 +12,8 @@ Een voordeel van een online linter is dat het lekker snel is, je hoeft niks te d
 
 
 
-* https://cogut.medium.com/what-is-linting-how-does-a-linter-work-49381f28fc60
-* https://www.jslint.com/ 
-* https://jshint.com/
+* C. (2022, 6 januari). What is Linting? How does a linter work? - CetinOgut. Medium. Geraadpleegd op 15 maart 2022, van https://cogut.medium.com/what-is-linting-how-does-a-linter-work-49381f28fc60 
+
+* Crockford, D. (z.d.). JSLint: The JavaScript Code Quality and Coverage Tool. JSLint. Geraadpleegd op 15 maart 2022, van https://www.jslint.com/
+
+* Kovalyov, A. (z.d.). JSHint, a JavaScript Code Quality Tool. Jshint. Geraadpleegd op 15 maart 2022, van https://jshint.com/
