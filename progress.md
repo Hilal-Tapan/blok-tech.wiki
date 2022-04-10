@@ -47,3 +47,9 @@ Ik heb verder gewerkt aan me templating engine en veel gepusht naar github.
 **Frontend**
 Deze week heb ik eigenlijk niet heel veel gedaan voor frontend omdat de deadlines van backend en project eerst kwamen. Hier was ik veel tijd aan kwijt dus sorry Danny. 🤓  😬
 
+## Week 5
+**Frontend**
+Dit was de frontend herkansing week. Dit was een heftige week voor mij. Ik had onwijs veel moeite met de API, omdat er zoveel verschillende API's zijn op het web had ik ook moeite met een goed voorbeeld zoeken of tutorials. Uiteindelijk ben ik eruit gekomen met behulp van student assistentes.
+
+**Backend**
+Backend moest ik was kleine aanpassingen voor doen voor A2. Ik wist in het begin niet zo goed hoe ik moest beginnen. Toen ging ik opzoek naar artikelen die mij daarbij konden helpen. Zo kwam ik na lang zoeken op een artikel die me slicen uitlegde. In het begin ging het even fout maar uiteindelijk lukte het! Ik was onwijs blij. Toen moest ik alleen nog aan het input field de gebruikersnaam koppelen. 
