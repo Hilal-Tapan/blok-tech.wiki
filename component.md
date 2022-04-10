@@ -1,8 +1,8 @@
 # Component
-## Wat is een progressive enhancement?
+### Wat is een progressive enhancement?
 
 
-## Het idee
+### Het idee
 De progressive enhancement die ik heb toegepast in mijn app is een pop-up melding geven zodra iemand een review verstuurd. Eerst wou ik een carousel maken, echter is dit niet gelukt. Ik heb wel wat onderzoek erover en waarom het niet is gelukt. 
 
 Voor de carousel dacht ik als browse API aan een aan drag and drop of aan de Intersection observer.
