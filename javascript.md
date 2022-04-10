@@ -27,7 +27,7 @@ Echter heb ik wel een andere progressive enhancement uitgewerkt en dat is dat je
 ### Third party API
 Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erachter dat deze allemaal geld kostte. Dus ging ik opzoek naar een gratis review API, Deze vond ik bij [fakerest API](https://fakerestapi.com) waar ze neppe reviews hadden van bedrijven zoals Apple, Adobe, Amazon etc. Na overleg met Danny vond hij dat ik hiermee gewoon aan de slag kon, omdat de techniek belangrijker was dan dat het neppe reviews zijn. Dus ik ging aan de slag. Ik was hier in totaal 4 dagen mee bezig want ik vond het behoorlijk lastig. Uiteindelijk is het gelukt met deze code:
 
-// Fetchen van de API
+```// Fetchen van de API
 fetch('https://www.fakerestapi.com/datasets/api/v1/mnc-companies-reviews.json')
     .then(res => res.json())
     .then(data => {
@@ -46,7 +46,7 @@ fetch('https://www.fakerestapi.com/datasets/api/v1/mnc-companies-reviews.json')
             const reviewContainer = document.getElementById('apiReviews')
             reviewContainer.innerHTML += reviewHtml
         });
-    });
+    });```
 
 Bron: https://blanken5.home.xs4all.nl/intersectionObserver.html
 * Intersection Observer API - Web APIs | MDN. (2022, 9 februari). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
