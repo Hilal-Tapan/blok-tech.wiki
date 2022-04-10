@@ -14,10 +14,11 @@ De gebruiker kan versleepbare elementen met een muis selecteren, die elementen n
 ### Intersection observer
 Deze kan worden ingezet om te zien welke elementen in een scrollend document in de viewport verschijnt. Vooral bij 'oneindig scrollende' pagina's is de Intersection Observer API onmisbaar omdat deze de prestaties van de pagina aanzienlijk verbetert. De Intersection Observer API registreert wanneer een element binnenkomt of is.
 
-### Progressive enhancement
-Na lang met de carousel geknoeid te hebben lukte dit helaas niet. Ik vond het lastig om het toe te passen omdat de images/hotspots uit de database werden ingeladen en bij alle voorbeelden en tutorials online was dat niet het geval. Ik werd er erg gefrustreerd van en was er heel lang mee bezig dus ik heb dat gelaten bij een carousel waar je doorheen kan scrollen.
+### Swipe carousel
+Na lang met de carousel geknoeid te hebben lukte dit helaas niet met de drag and drop of intersection observer. Ik vond het lastig om het toe te passen omdat de images/hotspots uit de database werden ingeladen en bij alle voorbeelden en tutorials online was dat niet het geval. Ik werd er erg gefrustreerd van en was er heel lang mee bezig dus ik heb dat gelaten bij een carousel waar je doorheen kan scrollen. Dit word ook als een progressive enhancement beschouwd.
 
-Echter heb ik wel een andere progressive enhancement uitgewerkt en dat is dat je een pop-up bericht krijgt zodra je review is verzonden. Dit vond ik ook best lastig omdat Javascript niet mijn beste vak is. Uiteindelijk na veel knoeien was het toch gelukt en dit is de javascript code die ik daarvoor heb opgezet:
+### Pop-up melding
+Ook heb ik een andere progressive enhancement uitgewerkt en dat is dat je een pop-up bericht krijgt zodra je review is verzonden. Dit vond ik ook best lastig omdat Javascript niet mijn beste vak is. Uiteindelijk na veel knoeien was het toch gelukt en dit is de javascript code die ik daarvoor heb opgezet:
 
 ![Schermafbeelding 2022-04-10 om 22 07 45](https://user-images.githubusercontent.com/94321859/162637757-ca3385a5-aac6-4112-81a1-842a2d448fc6.png)
 
