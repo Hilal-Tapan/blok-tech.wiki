@@ -1,4 +1,6 @@
 # Component
+## Wat is een progressive enhancement?
+
 
 # Templating
 De progressive enhancement die ik heb toegepast in mijn app is een pop-up melding geven zodra iemand een review verstuurd. Eerst wou ik een carousel maken, echter is dit niet gelukt. Ik heb wel wat onderzoek erover en waarom het niet is gelukt. Als Third party API laat ik recensies in.
@@ -20,3 +22,7 @@ Echter heb ik wel een andere progressive enhancement uitgewerkt en dat is dat je
 ![Schermafbeelding 2022-04-10 om 22 07 45](https://user-images.githubusercontent.com/94321859/162637757-ca3385a5-aac6-4112-81a1-842a2d448fc6.png)
 
 Als Javascript uit staat doet de knop het nog steeds en kan je nog steeds submitten alleen krijg je gewoon geen pop-up melding erover.
+
+* https://blanken5.home.xs4all.nl/intersectionObserver.html
+* Intersection Observer API - Web APIs | MDN. (2022, 9 februari). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+* HTML Drag and Drop API - Web APIs | MDN. (2022, 14 maart). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API
