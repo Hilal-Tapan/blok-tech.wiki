@@ -22,12 +22,12 @@ Als Javascript uit staat doet de knop het nog steeds en kan je nog steeds submit
 ### Third party API
 Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erachter dat deze allemaal geld kostte. Dus ging ik opzoek naar een gratis review API. Deze vond ik bij [fakerest API](https://fakerestapi.com) waar ze neppe reviews hadden van bedrijven zoals Apple, Adobe, Amazon etc. Na overleg met Danny vond hij dat ik hiermee gewoon aan de slag kon gaan, omdat de techniek belangrijker was dan dat het neppe reviews waren. Dus ging ik aan de slag. Ik was hier in totaal 4 dagen mee bezig want ik vond het behoorlijk lastig. Na veel onderzoek en vragen stellen bij student assistentes is het me uiteindelijk gelukt met deze code:
 
-Bron:
 ![Schermafbeelding 2022-04-10 om 22 07 29](https://user-images.githubusercontent.com/94321859/162637766-5d71f182-0a97-4e68-b670-138114b36460.png)
 
 [Api link](https://www.fakerestapi.com/datasets/api/v1/mnc-companies-reviews.json)
 
 
+**Bronnen:**
 https://blanken5.home.xs4all.nl/intersectionObserver.html
 * Intersection Observer API - Web APIs | MDN. (2022, 9 februari). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
 
