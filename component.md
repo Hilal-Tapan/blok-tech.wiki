@@ -26,11 +26,11 @@ Na lang met de carousel geknoeid te hebben lukte dit helaas niet met de drag and
 
 
 ### Pop-up melding
-Ook heb ik een andere progressive enhancement uitgewerkt en dat is dat je een pop-up bericht krijgt zodra je review is verzonden. Dit vond ik ook best lastig omdat Javascript niet mijn beste vak is. Uiteindelijk na veel knoeien was het toch gelukt en dit is de javascript code die ik daarvoor heb opgezet:
-
-![Schermafbeelding 2022-04-10 om 22 07 45](https://user-images.githubusercontent.com/94321859/162637757-ca3385a5-aac6-4112-81a1-842a2d448fc6.png)
+Ook heb ik een andere progressive enhancement uitgewerkt en dat is dat je een pop-up bericht krijgt zodra je review is verzonden. Dit vond ik ook best lastig omdat Javascript niet mijn beste vak is. Uiteindelijk na veel knoeien was het toch gelukt en ik was super blij!
 
 ![Schermafbeelding 2022-04-10 om 23 10 12](https://user-images.githubusercontent.com/94321859/162640014-9cf129ce-3d88-4e4a-93ce-3b44d99c0936.png)
+
+![Schermafbeelding 2022-04-10 om 22 07 45](https://user-images.githubusercontent.com/94321859/162637757-ca3385a5-aac6-4112-81a1-842a2d448fc6.png)
 
 Als Javascript uit staat doet de knop het nog steeds en kan je nog steeds submitten alleen krijg je gewoon geen pop-up melding erover.
 
