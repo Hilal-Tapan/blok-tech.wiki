@@ -28,9 +28,7 @@ Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erac
 
 
 **Bronnen:**
-https://blanken5.home.xs4all.nl/intersectionObserver.html
+* https://blanken5.home.xs4all.nl/intersectionObserver.html
 * Intersection Observer API - Web APIs | MDN. (2022, 9 februari). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
-
 * HTML Drag and Drop API - Web APIs | MDN. (2022, 14 maart). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API
-
 * https://fakerestapi.com  
