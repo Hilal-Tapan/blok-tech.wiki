@@ -11,6 +11,15 @@ Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erac
 ![Schermafbeelding 2022-04-10 om 22 07 29](https://user-images.githubusercontent.com/94321859/162637766-5d71f182-0a97-4e68-b670-138114b36460.png)
 
 
+![Schermafbeelding 2022-04-10 om 23 26 48](https://user-images.githubusercontent.com/94321859/162640558-0e4d3fa1-c461-4800-9702-21861351a39a.png)
+
+
+## Op het web
+
+![Schermafbeelding 2022-04-10 om 23 10 12](https://user-images.githubusercontent.com/94321859/162640529-badec376-6517-4d0a-9d9f-ce7c83b4bdc6.png)
+
+Zo ziet de API eruit in mijn app. Het zijn dus neppe reviews van grote bedrijven. Ik kon kiezen welke informatie ik allemaal wou laten zien maar ik heb gekozen voor reviewed_by en de review zelf. Dit heb ik gekozen omdat de gebruiker in mijn app ook deze punten kan invullen, zo sluit dit aan op elkaar.
+
 **Bronnen:**
 * https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
 * https://fakerestapi.com  
