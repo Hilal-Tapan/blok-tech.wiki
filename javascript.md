@@ -15,13 +15,13 @@ Na lang hiermee geknoeid te hebben lukte dit helaas niet. Ik vond het lastig om 
 
 Echter heb ik wel een andere progressive enhancement uitgewerkt en dat is dat je een pop-up bericht krijgt zodra je review is verzonden. Dit vond ik ook best lastig omdat Javascript niet mijn beste vak is. Uiteindelijk na veel knoeien was het toch gelukt.
 
-```const reviews = document.getElementsByClassName("reviewtje");```
-```const reviewsLabel = document.querySelectorAll(".submit-review-label");```
+* ```const reviews = document.getElementsByClassName("reviewtje");```
+* ```const reviewsLabel = document.querySelectorAll(".submit-review-label");```
 
-```//Na het klikken verschijnt de pop-up, zodra iemand klikt op de knop word het zichtbaar met initial```
-```document.getElementById("review-submit").addEventListener("click", () => {```
-``` document.getElementById("submit-text").style.display = "initial";```
-```});```
+* ```//Na het klikken verschijnt de pop-up, zodra iemand klikt op de knop word het zichtbaar met initial```
+* ```document.getElementById("review-submit").addEventListener("click", () => {```
+* ``` document.getElementById("submit-text").style.display = "initial";```
+* ```});```
 
 
 ### Third party API
