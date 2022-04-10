@@ -41,9 +41,9 @@ Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erac
     ```         <h2 class="review-name">${review.reviewed_by}</h2>```
     ```         <p class="review-description">${review.review}</p>  ```
      ```        `
-       ```  // Een container voor in de HTML aanmaken```
-     ```    const reviewContainer = document.getElementById('apiReviews')```
-     ```    reviewContainer.innerHTML += reviewHtml```
+       // Een container voor in de HTML aanmaken
+       const reviewContainer = document.getElementById('apiReviews')
+        reviewContainer.innerHTML += reviewHtml
       ```});```
 ```    });```
 
