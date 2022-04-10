@@ -10,8 +10,12 @@ De gebruiker kan versleepbare elementen met een muis selecteren, die elementen n
 ### Intersection observer
 Deze kan worden ingezet om te zien welke elementen in een scrollend document in de viewport verschijnt. Vooral bij 'oneindig scrollende' pagina's is de Intersection Observer API onmisbaar omdat deze de prestaties van de pagina aanzienlijk verbetert. De Intersection Observer API registreert wanneer een element binnenkomt of is.
 
+Na lang hiermee geknoeid te hebben lukte dit helaas niet. Ik vond het lastig om het toe te passen omdat de images/hotspots uit de database werden ingeladen. Ik werd er erg gefrustreerd van dus heb nu gewoon een carousel waar je doorheen kan scrollen.
+
+Echter heb ik wel een andere progressive enhancement uitgewerkt en dat is dat je een pop-up bericht krijgt zodra je review is verzonden.
+
 ### Third party API
-Ik wou als third party API google recensies inladen, alhoewel ik niet zeker ben of dit mogelijk is. Ik ga dit deze week uitproberen.
+Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erachter dat deze allemaal geld kostte. Dus ging ik opzoek naar een gratis review API, Deze vond ik bij [fakerest API](https://fakerestapi.com) waar ze neppe reviews hadden van bedrijven zoals Apple, Adobe, Amazon etc. Na overleg met Danny vond hij dat ik hiermee gewoon aan de slag kon, omdat de techniek belangrijker was dan dat het neppe reviews zijn. Dus ik ging aan de slag.
 
 Bron: https://blanken5.home.xs4all.nl/intersectionObserver.html
 * Intersection Observer API - Web APIs | MDN. (2022, 9 februari). MDN. Geraadpleegd op 15 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
