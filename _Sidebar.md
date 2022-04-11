@@ -12,9 +12,12 @@
 * [Coding standards](https://github.com/Hilal-Tapan/blok-tech/wiki/standards)
 * [Linters](https://github.com/Hilal-Tapan/blok-tech/wiki/linters)
 * [Deployment](https://github.com/Hilal-Tapan/blok-tech/wiki/deployment)
+
 ## Server-side
 * [Templating engine](https://github.com/Hilal-Tapan/blok-tech/wiki/templating)
 * [Database structure](https://github.com/Hilal-Tapan/blok-tech/wiki/database)
+* [Sass onderzoek](https://github.com/Hilal-Tapan/blok-tech/wiki/Sass)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/Hilal-Tapan/blok-tech/wiki/javascript)
 * [Component](https://github.com/Hilal-Tapan/blok-tech/wiki/component)
