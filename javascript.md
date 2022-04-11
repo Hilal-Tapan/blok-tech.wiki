@@ -4,7 +4,14 @@ API’s zorgen voor alle interacties tussen applicaties, gegevens en apparaten. 
 
 
 ## Mijn Third party API
-Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erachter dat deze allemaal geld kostte. Dus ging ik opzoek naar een gratis review API. Deze vond ik bij [fakerest API](https://fakerestapi.com) waar ze neppe reviews hadden van bedrijven zoals Apple, Adobe, Amazon etc. Na overleg met Danny vond hij dat ik hiermee gewoon aan de slag kon gaan, omdat de techniek belangrijker was dan dat het neppe reviews waren. Dus ging ik aan de slag. Ik was hier in totaal 4 dagen mee bezig want ik vond het behoorlijk lastig. Zo lastig dat ik het bijna had opgegeven en ermee wou stoppen. Uiteindelijk had ik toch wat student assistentes bericht en kreeg van Deanne een [Codepen](https://codepen.io/deannabosschert/pen/ExWKvxv?editors=1010 ) die me wat verderop hielp. Na een opzetje geschreven te hebben liep ik weer vast en vroeg aan Melvin of die er met mij samen naar kon kijken omdat verder alle studentassistentes niet beschikbaar waren. Melvins uitleg was super super fijn!! Hij legde me uit wat ik fout deed en hierna lukte het me en deed de API het met deze code:
+Ik wou als third party API google recensies inladen, na lang zoeken kwam ik erachter dat deze allemaal geld kostte. Dus ging ik opzoek naar een gratis review API. Deze vond ik bij [fakerest API](https://fakerestapi.com) waar ze neppe reviews hadden van bedrijven zoals Apple, Adobe, Amazon etc. 
+
+![Schermafbeelding 2022-04-11 om 16 38 28](https://user-images.githubusercontent.com/94321859/162763626-4c919835-7134-4167-87d7-557e0377f37e.png)
+
+![Schermafbeelding 2022-04-11 om 16 38 20](https://user-images.githubusercontent.com/94321859/162763649-cb0780d5-fa7f-4caa-92d5-f33166bb0445.png)
+
+
+Na overleg met Danny vond hij dat ik hiermee gewoon aan de slag kon gaan, omdat de techniek belangrijker was dan dat het neppe reviews waren. Dus ging ik aan de slag. Ik was hier in totaal 4 dagen mee bezig want ik vond het behoorlijk lastig. Zo lastig dat ik het bijna had opgegeven en ermee wou stoppen. Uiteindelijk had ik toch wat student assistentes bericht en kreeg van Deanne een [Codepen](https://codepen.io/deannabosschert/pen/ExWKvxv?editors=1010 ) die me wat verderop hielp. Na een opzetje geschreven te hebben liep ik weer vast en vroeg aan Melvin of die er met mij samen naar kon kijken omdat verder alle studentassistentes niet beschikbaar waren. Melvins uitleg was super super fijn!! Hij legde me uit wat ik fout deed en hierna lukte het me en deed de API het met deze code:
 
 [Api link](https://www.fakerestapi.com/datasets/api/v1/mnc-companies-reviews.json)
 
