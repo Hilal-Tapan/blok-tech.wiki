@@ -6,12 +6,9 @@
 * [Design & Styling](https://github.com/Hilal-Tapan/blok-tech/wiki/design-&-styling)
 
 ## Configuration
-* [Version Control](https://github.com/Hilal-Tapan/blok-tech/wiki/Version-Control)
 * [Text Editor](https://github.com/Hilal-Tapan/blok-tech/wiki/Text-editor)
 * [Command Line](https://github.com/Hilal-Tapan/blok-tech/wiki/Command-line)
 * [Coding standards](https://github.com/Hilal-Tapan/blok-tech/wiki/standards)
-* [Linters](https://github.com/Hilal-Tapan/blok-tech/wiki/linters)
-* [Deployment](https://github.com/Hilal-Tapan/blok-tech/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/Hilal-Tapan/blok-tech/wiki/templating)
